@@ -1,0 +1,163 @@
+/* ChatGPT-Style Custom CSS for Chainlit */
+
+/* Main container with sidebar effect */
+#chat-container {
+    max-width: 1200px !important;
+    margin: 0 auto;
+}
+
+/* System messages (history list) styling */
+.step[data-author="System"] {
+    background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%) !important;
+    border-left: 4px solid #667eea !important;
+    border-radius: 12px !important;
+    padding: 20px !important;
+    margin: 15px 0 !important;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08) !important;
+}
+
+/* History list items */
+.step[data-author="System"] h2 {
+    color: #667eea !important;
+    font-size: 20px !important;
+    margin-bottom: 15px !important;
+}
+
+/* User messages */
+.step[data-author="You"] {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+    color: white !important;
+    border-radius: 18px !important;
+    padding: 12px 18px !important;
+    margin: 10px 0 !important;
+}
+
+.step[data-author="You"] .step-content {
+    color: white !important;
+}
+
+/* Agent messages */
+.step[data-author="Agent"] {
+    background: white !important;
+    border: 1px solid #e0e0e0 !important;
+    border-radius: 18px !important;
+    padding: 12px 18px !important;
+    margin: 10px 0 !important;
+}
+
+/* Action buttons styling - like ChatGPT sidebar items */
+.step .actions button {
+    background: white !important;
+    border: 1px solid #e0e0e0 !important;
+    border-radius: 8px !important;
+    padding: 10px 15px !important;
+    margin: 5px !important;
+    transition: all 0.2s !important;
+    font-size: 13px !important;
+    text-align: left !important;
+    width: calc(100% - 10px) !important;
+    display: block !important;
+}
+
+.step .actions button:hover {
+    background: #f8f9fa !important;
+    border-color: #667eea !important;
+    transform: translateX(5px) !important;
+    box-shadow: 0 2px 8px rgba(102, 126, 234, 0.2) !important;
+}
+
+/* Input area */
+#chat-input {
+    border: 2px solid #e0e0e0 !important;
+    border-radius: 12px !important;
+    padding: 12px 16px !important;
+    transition: border-color 0.3s !important;
+}
+
+#chat-input:focus {
+    border-color: #667eea !important;
+    box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1) !important;
+}
+
+/* Send button */
+button[type="submit"] {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+    border: none !important;
+    border-radius: 8px !important;
+    padding: 10px 20px !important;
+    color: white !important;
+    font-weight: 600 !important;
+    transition: transform 0.2s !important;
+}
+
+button[type="submit"]:hover {
+    transform: scale(1.05) !important;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #667eea;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #5568d3;
+}
+
+/* Header */
+#header {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+    padding: 15px 30px !important;
+    border-radius: 0 0 20px 20px !important;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1) !important;
+}
+
+/* Conversation titles in history */
+.step[data-author="System"] strong {
+    color: #333 !important;
+    font-size: 15px !important;
+    display: block !important;
+    margin-bottom: 5px !important;
+}
+
+/* Timestamps and metadata */
+.step[data-author="System"] em {
+    color: #666 !important;
+    font-size: 12px !important;
+}
+
+/* Welcome message */
+.step[data-author="Agent"]:first-of-type {
+    background: linear-gradient(135deg, #fff5f5 0%, #ffe5e5 100%) !important;
+    border-left: 4px solid #667eea !important;
+    padding: 20px !important;
+    border-radius: 12px !important;
+}
+
+/* Loading/thinking indicator */
+.step .spinner {
+    border-color: #667eea !important;
+}
+
+/* Make the chat feel more spacious */
+.step {
+    max-width: 900px !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+}
+
+/* Replay messages styling */
+.step[data-author="You"] em,
+.step[data-author="Agent"] em {
+    opacity: 0.8;
+    font-size: 11px;
+}
